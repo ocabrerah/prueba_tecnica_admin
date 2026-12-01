@@ -1,0 +1,3 @@
+referencia,pedido,sku,cantidad,usuario,hora,origen
+PRE-002,P0902,B,3,despacho01,2026-12-05 17:55,sistema
+CT-002,P1002,A,10,despacho02,2026-12-05 18:20,sistema

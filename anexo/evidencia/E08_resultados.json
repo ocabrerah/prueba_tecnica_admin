@@ -1,0 +1,55 @@
+{
+  "stock_inicial": {
+    "A": 100,
+    "B": 80
+  },
+  "stock_en_copia_1750": {
+    "A": 95,
+    "B": 80
+  },
+  "stock_antes_de_falla_1830": {
+    "A": 85,
+    "B": 77
+  },
+  "antiguedad_copia_min": 40,
+  "stock_restaurado_sin_journal": {
+    "A": 95,
+    "B": 80
+  },
+  "stock_con_journal": {
+    "A": 85,
+    "B": 77
+  },
+  "control_filas": 6,
+  "control_folios_unicos": 5,
+  "conciliacion": {
+    "CT-001": "NUEVO",
+    "CT-002": "YA_APLICADO",
+    "CT-003": "PENDIENTE",
+    "CT-004": "PENDIENTE",
+    "CT-005": "NUEVO"
+  },
+  "reenvios_identicos_ignorados": [
+    "CT-005"
+  ],
+  "stock_final": {
+    "A": 83,
+    "B": 73
+  },
+  "movimientos_unicos": 5,
+  "pedidos_pendientes": 2,
+  "descuentos_totales_desde_inicial": {
+    "A": 17,
+    "B": 7
+  },
+  "unidades_salidas_fisicas_contingencia": 16,
+  "unidades_añadidas_por_conciliacion": 6,
+  "segunda_importacion_sin_cambios": true,
+  "ct005_con_9A": "CONFLICTO",
+  "saldo_sin_cambio_tras_conflicto": true,
+  "salida_999A": "RECHAZADO",
+  "sin_movimiento_huerfano": true,
+  "integrity_check": "ok",
+  "foreign_key_check_errores": 0,
+  "verificacion_contra_informe": "OK"
+}
